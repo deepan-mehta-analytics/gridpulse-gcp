@@ -313,6 +313,9 @@ gridpulse-gcp/
 ├── PROJECT-STATUS.md          ← ecosystem-wide status snapshot
 ├── Makefile                   ← up/down/seed/pipeline/test-*/cloud-* targets
 ├── docker-compose.yml         ← local emulator stack (Pub/Sub, Bigtable, Postgres, MinIO, Spark, Airflow…)
+├── docker/postgres-init/      ← creates the Airflow metadata database on first Postgres start
+├── pyproject.toml             ← Python package and dependency pins
+├── .github/workflows/ci.yml   ← Terraform fmt/validate, compose config check, runner-pin guard
 ├── .env.example                ← placeholder config, no real identifiers
 ├── docs/                       ← exam-guide map, ADRs, data-source + cost docs
 │   ├── exam-guide-map.md      ← every v4.2 sub-objective → file → evidence status
@@ -357,13 +360,15 @@ gridpulse-gcp/
 │   ├── monitoring/                 ← alert policies, dashboards
 │   ├── dr/                          ← disaster-recovery runbook
 │   └── cost/                        ← Editions/reservations study
-└── tests/                            ← unit, data-quality/contract, and integration tests
-    ├── unit/                        ← pipeline logic unit tests
-    ├── data/                         ← data-quality/contract tests
-    └── integration/                  ← end-to-end emulator-backed tests
+└── tests/                            ← contract, unit, data-quality and integration tests (18 today)
+    ├── contract/                    ← Avro bronze contract tests (4)
+    ├── unit/                        ← pipeline logic unit tests (10)
+    ├── integration/                  ← end-to-end emulator-backed tests (4)
+    ├── data/                         ← data-quality tests (planned)
+    └── fixtures/                     ← sample BMRS API responses used by the tests
 ```
 
-Every directory gets its own `README.md` stating its purpose and which exam
+Every module directory gets its own `README.md` stating its purpose and which exam
 objectives it serves. Empty directories carry a `.gitkeep`. **Phase 0
 shipped the directory scaffolding, per-directory READMEs, and config
 (Terraform skeleton, docker-compose, Makefile, CI) shown in the tree above.
