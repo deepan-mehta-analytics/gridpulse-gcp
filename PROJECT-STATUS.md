@@ -27,7 +27,12 @@ and doc corrections remain — see
 | 7 — Cloud demo window | ⏳ Pending | |
 
 ## Last commit
-24e9711 docs: add evidence statuses to exam map, tone down coverage claims
+See `git log` on `main` (a hard-coded hash here goes stale with every
+commit, including the one that updates it).
+
+## CI
+GitHub Actions on `ubuntu-26.04` (trial run passed 2026-12-14): Terraform
+fmt/validate, compose config check, and a runner-pin guard.
 
 ## Metrics
 No results yet — the pipeline isn't wired end-to-end via `make` (individual

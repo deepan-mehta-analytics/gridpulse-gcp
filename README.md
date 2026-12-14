@@ -98,7 +98,7 @@ bill.
 | Orchestration | Cloud Composer / Airflow (docker-compose) | DAG scheduling, retries, backfill |
 | IaC | Terraform 1.6+ | Every resource, local-twin and cloud parameterised |
 | Serving | FastAPI on Cloud Run | Gold-mart API |
-| CI/CD | GitHub Actions | Lint, unit tests, `terraform validate`, Dataform compile |
+| CI/CD | GitHub Actions | Today: `terraform fmt`/`validate`, compose config check, runner-pin guard. Planned: lint, unit tests, Dataform compile |
 
 ---
 
