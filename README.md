@@ -292,7 +292,7 @@ Key decisions this architecture rests on:
    fuel type, with every transform written and reviewed as Dataform SQLX.
 4. **Governance** — Dataplex zones and data-quality scans, Cloud DLP
    profiling, and policy-tag masking sit in front of anything shared
-   through Analytics Hub.
+   through BigQuery sharing (formerly Analytics Hub).
 5. **Analytics/ML** — An ARIMA_PLUS demand forecast is benchmarked against
    the published day-ahead forecast baseline — beating or losing to it is
    reported honestly either way. A boosted-tree classifier flags imbalance
@@ -405,7 +405,7 @@ corrections remain.** See
 | DLP + policy-tag masking | `govern/dlp/`, `govern/policy_tags/` | §4.1, §1.1 |
 | BQML forecasting & classification | `ml/forecasting/`, `ml/classification/` | §4.2 |
 | Embeddings + vector-search RAG | `ml/embeddings/`, `agents/rag/` | §4.2 |
-| Analytics Hub sharing | `serving/` | §4.3 |
+| BigQuery sharing (formerly Analytics Hub) | `serving/` | §4.3 |
 | BigQuery Editions/reservations study | `ops/cost/` | §5.3 |
 | Monitoring & alerting | `ops/monitoring/` | §5.4 |
 | Agent tiers (Analyst/Ops) + eval harness | `agents/analyst/`, `agents/ops/`, `agents/eval/` | §2.2, §4.2 |

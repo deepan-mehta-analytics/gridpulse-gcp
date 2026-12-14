@@ -6,7 +6,7 @@ honestly how far that demonstration has got.
 
 - **Official guide:** https://cloud.google.com/learn/certification/data-engineer
   (the guide itself is the linked PDF on that page). Structure and section
-  weights were re-checked on 2026-09-24 and are unchanged from the
+  weights were re-checked on 2026-12-14 (full PDF text) and are unchanged from the
   2026-08-16 baseline. See `exam-guide-delta.md`.
 - **Topic summaries below are my own shorthand, not Google's wording.**
   Read the official guide for the authoritative text.
@@ -36,7 +36,7 @@ honestly how far that demonstration has got.
 | 3.4 | Data platform design: catalog, federated governance | Dataplex zones & DQ scans | `govern/dataplex/` | 🟡 Designed | Dataplex module stub only |
 | 4.1 | Preparing data for visualisation: BI tools, precomputation, masking/security | DLP + policy-tag masking | `govern/dlp/`, `govern/policy_tags/` | 🟡 Designed | Masking approach in [ADR 0003](adr/0003-masking-policy-household-data.md); DLP module stub |
 | 4.2 | Preparing data for AI/ML: features, training/serving, unstructured data for RAG | BQML + embeddings/RAG | `ml/forecasting/`, `ml/classification/`, `ml/embeddings/`, `agents/rag/` | ⬜ Not started | — |
-| 4.3 | Sharing data: sharing rules, dataset and report publishing | Analytics Hub sharing | `serving/` | ⬜ Not started | — |
+| 4.3 | Sharing data: sharing rules, dataset and report publishing, BigQuery sharing (formerly Analytics Hub) | BigQuery sharing | `serving/` | ⬜ Not started | — |
 | 5.1 | Optimising resources: cost vs. need, persistent vs. job-based clusters | Dataproc Serverless backfill | `transform/spark/` | 🟡 Designed | Budget-alert Terraform resource (`infra/terraform/modules/budget/`) + `cost-model.md`; not yet applied |
 | 5.2 | Automation & repeatability: scheduled, repeatable orchestration | Composer/Workflows orchestration | `orchestrate/dags/` | ✅ Shown | Replay DAG runs in local Airflow (manual trigger); scheduled DAGs still to do |
 | 5.3 | Organising workloads: capacity planning, interactive vs. batch | Editions/reservations study | `ops/cost/` | ⬜ Not started | — |
