@@ -42,7 +42,8 @@ See README Results section for the five metrics that will populate here.
 ## Exam coverage
 PDE v4.2: 6 of 19 sub-objectives ✅ shown (local stack), 10 🟡 designed,
 3 ⬜ not started — see `docs/exam-guide-map.md`. Guide re-checked
-2026-09-24: still v4.2, with a pending product-branding update announced.
+2026-12-14 (full PDF text): still v4.2 and unchanged, except Analytics Hub is now
+named BigQuery sharing; a separate renewal-exam guide now exists.
 
 ## Known gaps
 Dataplex and Datastream have no local emulator twin (cloud-only, evidenced
