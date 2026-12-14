@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   lint-and-validate:                      # single job for Phase 0's lightweight check set
-    runs-on: ubuntu-24.04        # pinned: proven on 24.04, 26.04 not yet trialled; never ubuntu-latest (guard job)
+    runs-on: ubuntu-26.04        # pinned: 26.04 trial run passed 2026-12-14; never ubuntu-latest (guard job)
 
     steps:
       - name: Checkout repository          # pull the PR's code
@@ -50,7 +50,7 @@ jobs:
   # if any workflow uses a moving "-latest" runner label.
   runner-pin-guard:
     name: Runner pin guard                                   # label shown in the Actions UI
-    runs-on: ubuntu-24.04        # pinned: proven on 24.04, 26.04 not yet trialled; never ubuntu-latest (guard job)
+    runs-on: ubuntu-26.04        # pinned: 26.04 trial run passed 2026-12-14; never ubuntu-latest (guard job)
     steps:
       - uses: actions/checkout@v4                                     # check out the workflow files
       - name: Fail on moving runner labels                   # the fail-safe check
